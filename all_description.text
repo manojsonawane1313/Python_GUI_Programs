@@ -1,0 +1,50 @@
+ClassObject_1 = pass keword use
+ClassObject_2 = create class : name, occupation, networth and display
+ClassObject_3 = create a class named myclass with a property named x.
+ClassObject_4 = create a class to accept input from user and display accepted input using constructor
+ClassObject_5 = single inheritance program is accurate but cant run
+ClassObject_6 = multible inheritance it also cant run
+exeption_1   = try except and else
+exeption_2   = try and except only
+GUI_1        = program for tkinter
+GUI_2        = program for insert label
+GUI_3        = program without variable
+GUI_4        = program for resizing window
+GUI_5        = geometry,misize,maxsize
+GUI_6        = display png image using label
+GUI_7        = display jpg image using label
+GUI_8        = label and pack properties 
+GUI_9        = frame in tkinter 
+GUI_10       = button in tkinter 
+GUI_11       = input and print 
+GUI_12       =  same as pre.. with checkbox
+GUI_13       = input and record in seprate file
+GUI_14       = Canvas
+GUI_15       = events 
+GUI_16       = menus 
+GUI_17       = menus and submenus
+GUI_18       = message box (pop up box)
+GUI_19       = sliders
+GUI_20       = radio buttons
+GUI_21       = listbox
+GUI_22       = Scrollbar
+GUI_23       = stutasbar
+GUI_24       = tip, trics and function
+GUI_25       = calculater
+GUI_26       =
+GUI_27       =
+GUI_28       =
+GUI_29       =
+
+
+
+
+
+
+
+
+
+
+
+
+
